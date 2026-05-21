@@ -1,0 +1,21 @@
+city,region,avg_rent,transport_score,safety_score,student_score,family_score,nightlife_score,job_opportunities,cost_of_living,income_level
+London,Greater London,2200,10,6,9,7,10,10,9,10
+Manchester,North West,1400,8,7,9,8,8,8,6,7
+Birmingham,West Midlands,1200,7,6,7,8,7,7,5,6
+Edinburgh,Scotland,1800,7,9,8,9,6,7,7,8
+Glasgow,Scotland,1300,7,7,8,7,7,6,5,6
+Leeds,West Yorkshire,1250,7,7,8,8,7,7,5,6
+Bristol,South West,1700,8,8,8,8,8,8,7,8
+Liverpool,North West,1100,7,6,8,7,8,6,5,5
+Cardiff,Wales,1200,6,8,7,8,6,6,5,5
+Newcastle,North East,1050,6,7,8,7,7,5,4,5
+Oxford,Oxfordshire,2100,7,9,10,8,5,8,8,9
+Cambridge,Cambridgeshire,2200,7,9,10,8,5,8,8,9
+Leicester,East Midlands,1150,6,7,7,8,6,6,5,5
+Sheffield,South Yorkshire,1100,7,8,8,8,6,6,5,5
+Nottingham,East Midlands,1150,7,7,8,7,7,6,5,5
+Brighton,East Sussex,1900,8,7,8,7,9,7,8,8
+Coventry,West Midlands,1000,6,7,8,7,5,6,4,5
+Southampton,South East,1450,7,8,7,8,6,7,6,7
+York,North Yorkshire,1600,6,9,7,9,5,6,7,7
+Reading,Berkshire,1800,8,8,7,8,6,8,7,8

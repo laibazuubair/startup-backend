@@ -1,0 +1,7 @@
+city,underground,bus_score,train_score,walkability,traffic_level,airport_access
+London,10,10,10,8,9,10
+Manchester,6,8,8,7,6,8
+Birmingham,5,7,7,6,7,8
+Edinburgh,4,7,7,9,4,7
+Leeds,3,7,6,7,5,6
+Bristol,2,7,6,8,6,7

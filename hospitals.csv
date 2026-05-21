@@ -1,0 +1,6 @@
+hospital_name,city,area,rating,emergency,private,distance
+St Thomas Hospital,London,Chelsea,9,Yes,No,3
+Manchester Royal Infirmary,Manchester,Didsbury,8,Yes,No,4
+Royal Edinburgh Hospital,Edinburgh,Morningside,9,Yes,No,2
+Bristol Royal Hospital,Bristol,Clifton,8,Yes,No,3
+Queen Elizabeth Hospital,Birmingham,Harborne,8,Yes,No,2

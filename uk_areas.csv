@@ -1,0 +1,16 @@
+area,city,avg_rent,crime_rate,school_rating,transport_rating,family_friendly,student_friendly,luxury_score,distance_to_center
+Chelsea,London,3000,2,10,9,10,6,10,2
+Croydon,London,1700,5,7,8,7,7,6,10
+Canary Wharf,London,2800,3,9,10,8,8,10,1
+Didsbury,Manchester,1300,3,9,8,9,7,8,4
+Fallowfield,Manchester,900,5,6,8,5,10,4,3
+Salford,Manchester,1100,4,7,9,7,8,6,2
+Harborne,Birmingham,1200,4,8,7,8,6,7,4
+Jewellery Quarter,Birmingham,1350,5,7,8,7,8,7,2
+Leith,Edinburgh,1400,3,8,8,8,7,7,3
+Morningside,Edinburgh,1800,2,10,7,10,5,9,4
+Clifton,Bristol,1900,3,9,8,9,8,9,2
+Headingley,Leeds,950,5,7,8,6,9,5,3
+Jesmond,Newcastle,1000,4,8,8,7,9,6,2
+Roath,Cardiff,900,4,7,8,7,8,5,2
+Kensington,Liverpool,850,5,6,7,6,8,4,3

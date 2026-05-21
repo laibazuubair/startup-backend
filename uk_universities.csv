@@ -1,0 +1,9 @@
+university,city,ranking,international_students,tuition_avg,student_satisfaction,graduate_employment
+University of Oxford,Oxford,1,45,28000,95,98
+University of Cambridge,Cambridge,2,43,29000,95,99
+Imperial College London,London,3,50,32000,93,99
+University of Manchester,Manchester,8,40,24000,89,95
+University of Edinburgh,Edinburgh,10,44,26000,91,96
+University of Bristol,Bristol,12,38,25000,88,94
+University of Leeds,Leeds,15,36,23000,87,93
+University of Birmingham,Birmingham,16,35,22000,86,92

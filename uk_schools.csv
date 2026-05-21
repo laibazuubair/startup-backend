@@ -1,0 +1,9 @@
+school_name,city,area,type,rating,fees,international,ages,gcse_score,distance_from_area
+Manchester Grammar School,Manchester,Didsbury,Private,9,1200,Yes,11-18,98,5
+Didsbury High School,Manchester,Didsbury,State,8,0,No,11-18,84,2
+St Paul's School,London,Chelsea,Private,10,2500,Yes,7-18,99,4
+Westminster School,London,Canary Wharf,Private,10,2700,Yes,11-18,99,5
+Morningside Academy,Edinburgh,Morningside,State,9,0,No,5-18,90,1
+Clifton College,Bristol,Clifton,Private,9,1800,Yes,6-18,92,2
+Headingley Primary,Leeds,Headingley,State,8,0,No,5-11,85,1
+Roath Park School,Cardiff,Roath,State,7,0,No,11-18,80,3
